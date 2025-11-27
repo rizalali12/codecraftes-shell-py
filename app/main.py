@@ -9,6 +9,7 @@ def main():
         command = input()
         if command == "exit":
             program = False
+            break
         print(f"{command}: command not found")
         sys.stdout.write("$ ")
 
