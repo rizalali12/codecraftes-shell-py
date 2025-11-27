@@ -7,10 +7,10 @@ def main():
     program = True
     while program:
         command = input()
-        print(f"{command}: command not found")
-        sys.stdout.write("$ ")
         if command == "exit":
             program = False
+        print(f"{command}: command not found")
+        sys.stdout.write("$ ")
 
 if __name__ == "__main__":
     main()
