@@ -4,10 +4,13 @@ import sys
 def main():
     # TODO: Uncomment the code below to pass the first stage
     sys.stdout.write("$ ")
-    while True:
+    program = True
+    while program:
         command = input()
         print(f"{command}: command not found")
         sys.stdout.write("$ ")
+        if command == "exit":
+            program = False
 
 if __name__ == "__main__":
     main()
