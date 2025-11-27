@@ -19,7 +19,7 @@ def main():
             if splitCommand[1] in executableCommand:
                 print(f"{splitCommand[1]} is a shell builtin")
             else:
-                print(f"{splitCommand[1]}: command not found")
+                print(f"{splitCommand[1]} command not found")
         else:
             print(f"{command}: command not found")
         sys.stdout.write("$ ")
