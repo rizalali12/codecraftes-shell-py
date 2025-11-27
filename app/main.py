@@ -10,6 +10,8 @@ def main():
         if command == "exit":
             program = False
             break
+        elif command == "echo":
+            print(f"{command}")
         print(f"{command}: command not found")
         sys.stdout.write("$ ")
 
