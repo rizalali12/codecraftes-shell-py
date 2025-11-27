@@ -5,7 +5,7 @@ def main():
     # TODO: Uncomment the code below to pass the first stage
     sys.stdout.write("$ ")
     program = True
-    executableCommand = {"echo", "exit"}
+    executableCommand = {"echo", "exit", "type"}
     while program:
         command = input()
         if command == "exit":
@@ -19,7 +19,7 @@ def main():
             if splitCommand[1] in executableCommand:
                 print(f"{splitCommand[1]} is a shell builtin")
             else:
-                print(f"{splitCommand[1]} command not found")
+                print(f"{splitCommand[1]}: not found")
         else:
             print(f"{command}: command not found")
         sys.stdout.write("$ ")
