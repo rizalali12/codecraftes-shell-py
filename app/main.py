@@ -11,7 +11,8 @@ def main():
             program = False
             break
         elif command.startswith("echo"):
-            print(f"{command}")
+            splitCommand = command.split("echo")
+            print(f"{splitCommand[1]}")
         else:
             print(f"{command}: command not found")
         sys.stdout.write("$ ")
