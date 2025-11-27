@@ -5,7 +5,7 @@ def main():
     # TODO: Uncomment the code below to pass the first stage
     sys.stdout.write("$ ")
     program = True
-    executableCommand = {"echo", "exit"}
+    executableCommand = ["echo", "exit"]
     while program:
         command = input()
         if command == "exit":
